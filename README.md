@@ -249,6 +249,7 @@ Tissue regions from expression plus spatial context.
 | [spaVAE](https://github.com/ttgump/spaVAE) | Gaussian-process VAE capturing spatial correlation for clustering, denoising, imputation and resolution enhancement; ATAC/multi-omics variants. | Python | [Nature Methods 2024](https://doi.org/10.1038/s41592-024-02257-y) | ![](https://img.shields.io/github/stars/ttgump/spaVAE?style=flat-square&logo=github&label=) |
 | [BASS](https://github.com/zhengli09/BASS) | Bayesian hierarchical model jointly performing cell-type clustering and spatial domain detection across multiple tissue sections. | R | [Genome Biology 2022](https://doi.org/10.1186/s13059-022-02734-7) | ![](https://img.shields.io/github/stars/zhengli09/BASS?style=flat-square&logo=github&label=) |
 | [SpaceFlow](https://github.com/hongleir/SpaceFlow) | Spatially regularized deep graph network learning embeddings for domains and pseudo-spatiotemporal maps of tissues. | Python | [Nature Communications 2022](https://doi.org/10.1038/s41467-022-31739-w) | ![](https://img.shields.io/github/stars/hongleir/SpaceFlow?style=flat-square&logo=github&label=) |
+| [WEST](https://github.com/JiazhangCai/WEST) | Combines embeddings from multiple spatial transcriptomics methods to identify tissue domains through ensemble clustering. | Python | [Cell Reports Methods 2024](https://doi.org/10.1016/j.crmeth.2024.100886) | ![](https://img.shields.io/github/stars/JiazhangCai/WEST?style=flat-square&logo=github&label=) |
 
 ### Deconvolution & single-cell mapping
 
